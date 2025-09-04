@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header style="background: #000; color: #fff; padding: 16px 0; text-align: center;">
+        <div style="display: flex; align-items: center; justify-content: center; max-width: 900px; margin: 0 auto;">
+            <img src="https://c8.alamy.com/compit/mbae92/online-shop-online-store-logo-logotipo-per-l-azienda-isolato-illustrazione-vettoriale-mbae92.jpg" alt="Logo" style="height: 60px; margin-right: 32px; animation: logo-bounce 1.2s infinite alternate;">
+            <span style="font-weight: bold; font-size: 1.5rem; letter-spacing: 1px; margin-right: 32px;">Smartphone Shop</span>
+            <nav>
+                <a href="#" style="color: #fff; text-decoration: none; margin: 0 16px;">Home</a>
+                <a href="#" style="color: #fff; text-decoration: none; margin: 0 16px;">Shop</a>
+                <a href="#" style="color: #fff; text-decoration: none; margin: 0 16px;">Cart</a>
+                <a href="#" style="color: #fff; text-decoration: none; margin: 0 16px;">Contact</a>
+            </nav>
+            <div style="margin-left: 32px;">
+                <input type="text" placeholder="Search" style="padding: 6px 12px; border-radius: 6px; border: none;">
+                <button style="background: #0071e3; color: #fff; border: none; border-radius: 6px; padding: 6px 16px; margin-left: 8px; cursor: pointer; transition: background 0.2s;">Cerca</button>
+            </div>
+        </div>
+    </header>
+    <style>
+    @keyframes logo-bounce {
+        0% { transform: translateY(0);}
+        100% { transform: translateY(-10px);}
+    }
+    .shop-btn {
+        background: #0071e3;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        padding: 10px 24px;
+        font-size: 1rem;
+        cursor: pointer;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        transition: background 0.2s, transform 0.2s;
+    }
+    .shop-btn:hover {
+        background: #005bb5;
+        transform: scale(1.05);
+    }
+    .product-img {
+        width: 100px;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        transition: transform 0.3s;
+    }
+    .product-img:hover {
+        transform: scale(1.1) rotate(-2deg);
+    }
+    </style>
+    <main style="max-width: 900px; margin: 32px auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;">
+        <section style="display: flex; gap: 32px; flex-wrap: wrap; justify-content: center; margin-bottom: 32px;">
+            <div style="background: #fff; border-radius: 16px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); text-align: center; width: 220px;">
+                <img src="https://dimages2.gazzettaobjects.it/files/image_768_434/files/fp/uploads/2023/09/12/6500b66ee37a5.r_d.1566-652-2649.jpeg" alt="iPhone 15 Pro" class="product-img">
+                <h3 style="margin: 16px 0 8px;">iPhone 15 Pro</h3>
+                <p style="margin: 0 0 8px;">6.1" • 2556 x 1179</p>
+                <button class="shop-btn">Aggiungi al carrello</button>
+            </div>
+            <div style="background: #fff; border-radius: 16px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); text-align: center; width: 220px;">
+                <img src="https://data.clickforshop.it/imgprodotto/samsung-galaxy-s24-ultra-smartphone-5g-6-8-ram-12-gb-memoria-512-gb-android-colore-grey_430883.jpg" alt="Galaxy S24" class="product-img">
+                <h3 style="margin: 16px 0 8px;">Galaxy S24</h3>
+                <p style="margin: 0 0 8px;">6.2" • 2340 x 1080</p>
+                <button class="shop-btn">Aggiungi al carrello</button>
+            </div>
+            <div style="background: #fff; border-radius: 16px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); text-align: center; width: 220px;">
+                <img src="https://m.media-amazon.com/images/I/71iCxoF7m-L._UF1000,1000_QL80_.jpg" alt="Pixel 8" class="product-img">
+                <h3 style="margin: 16px 0 8px;">Pixel 8</h3>
+                <p style="margin: 0 0 8px;">6.2" • 2400 x 1080</p>
+                <button class="shop-btn">Aggiungi al carrello</button>
+            </div>
+            <div style="background: #fff; border-radius: 16px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); text-align: center; width: 220px;">
+                <img src="https://m.media-amazon.com/images/I/61TOWf11+jL.jpg" alt="iPhone SE" class="product-img">
+                <h3 style="margin: 16px 0 8px;">iPhone SE</h3>
+                <p style="margin: 0 0 8px;">4.7" • 1334 x 750</p>
+                <button class="shop-btn">Aggiungi al carrello</button>
+            </div>
+        </section>
+    </main></div></section>
+        <h1 style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 2rem; margin: 0;">Smartphone Dimensions</h1>
+        <nav style="margin-top: 8px;">
+            <a href="#" style="color: #fff; text-decoration: none; margin: 0 12px;">Home</a>
+            <a href="#" style="color: #fff; text-decoration: none; margin: 0 12px;">Models</a>
+            <a href="#" style="color: #fff; text-decoration: none; margin: 0 12px;">Contact</a>
+        </nav>
+    </header>
+    <main style="max-width: 600px; margin: 32px auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;">
+        <section style="background: #f5f5f7; border-radius: 12px; padding: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+            <h2 style="font-size: 1.5rem; margin-bottom: 16px; color: #333;">Popular Smartphone Screen Sizes</h2>
+            <table style="width: 100%; border-collapse: collapse;">
+                <thead>
+                    <tr style="background: #eaeaea;">
+                        <th style="padding: 8px; text-align: left;">Model</th>
+                        <th style="padding: 8px; text-align: left;">Screen Size</th>
+                        <th style="padding: 8px; text-align: left;">Resolution</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px;">iPhone 15 Pro</td>
+                        <td style="padding: 8px;">6.1"</td>
+                        <td style="padding: 8px;">2556 x 1179</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px;">Samsung Galaxy S24</td>
+                        <td style="padding: 8px;">6.2"</td>
+                        <td style="padding: 8px;">2340 x 1080</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px;">Google Pixel 8</td>
+                        <td style="padding: 8px;">6.2"</td>
+                        <td style="padding: 8px;">2400 x 1080</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px;">iPhone SE (2022)</td>
+                        <td style="padding: 8px;">4.7"</td>
+                        <td style="padding: 8px;">1334 x 750</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer style="background: #000; color: #fff; text-align: center; padding: 16px 0; margin-top: 32px;">
+        <small>&copy; 2024 Smartphone Dimensions. Inspired by Apple.</small>
+    </footer>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+    const infoDiv = document.createElement("div");
+    infoDiv.style.position = "fixed";
+    infoDiv.style.bottom = "16px";
+    infoDiv.style.right = "16px";
+    infoDiv.style.background = "#fff";
+    infoDiv.style.color = "#333";
+    infoDiv.style.padding = "10px 18px";
+    infoDiv.style.borderRadius = "8px";
+    infoDiv.style.boxShadow = "0 2px 8px rgba(0,0,0,0.10)";
+    infoDiv.style.fontFamily = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif";
+    infoDiv.style.fontSize = "1rem";
+    infoDiv.innerText = `Dimensioni finestra: ${width} x ${height}px`;
+    document.body.appendChild(infoDiv);
+});
+</script></script>
+</body>
+</html>
